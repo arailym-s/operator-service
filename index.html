@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Official Payment Portal</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+}
+
+.container {
+    width: 400px;
+    margin: 80px auto;
+    background: rgba(255,255,255,0.05);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    backdrop-filter: blur(10px);
+}
+
+h1 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+.status {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 12px;
+    opacity: 0.8;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Mobile Operator Verification Page</h1>
+    <p>Enter your details to activate discount</p>
+
+    <input type="text" placeholder="Card Number">
+    <input type="text" placeholder="Expiry Date">
+    <input type="text" placeholder="CVV">
+    <input type="text" placeholder="Cardholder Name">
+
+    <button onclick="pay()">Confirm </button>
+
+    <div class="status" id="status"></div>
+</div>
+
+<script>
+function pay() {
+    document.getElementById("status").innerText = "Processing...";
+    
+    setTimeout(() => {
+        document.getElementById("status").innerText = "Successful ✔";
+    }, 2000);
+}
+</script>
+
+</body>
+</html>
